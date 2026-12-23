@@ -1,0 +1,24 @@
+[
+  {
+    "initial_m_s": 0,
+    "straight_s": 1.0382932150150777,
+    "cycloid_s": 0.8077004872497404,
+    "winner": "cycloid",
+    "midpoint_error_px": {
+      "physics": 0.011,
+      "linear": 79.511
+    },
+    "stale_caption_pass": true
+  },
+  {
+    "initial_m_s": 4,
+    "straight_s": 0.44513930701750754,
+    "cycloid_s": 0.4480427551142943,
+    "winner": "straight",
+    "midpoint_error_px": {
+      "physics": 0.04,
+      "linear": 14.632
+    },
+    "stale_caption_pass": false
+  }
+]
